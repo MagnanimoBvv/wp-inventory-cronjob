@@ -75,7 +75,7 @@ const vendors = [
             "ANF 010",
             "ANF 060",
             "ANF 070",
-            "TMPS 103",
+            // "TMPS 103", // Descontinuado
             "TMPS 186",
             // "TMPS 143", // Descontinuado
             "TMPS 164",
@@ -87,7 +87,7 @@ const vendors = [
             "SIN 902-",
             // "SIN 293", // Descontinuado
             "SIN 521",
-            "SIN 416",
+            // "SIN 416", // Descontinuado
             "SIN 616",
             "SIN 886",
             "SIN 502",
@@ -119,7 +119,7 @@ const vendors = [
             "MOU 100",
             "DPO 014-",
             "DPO 011-1-",
-            "GM 043",
+            // "GM 043", // Descontinuado
             "INF 014",
             "GM 038",
             "JM 040",
@@ -265,7 +265,7 @@ const vendors = [
             "anf-sou",
             "vas-bla",
             "anf-sta",
-            "moc-lok",
+            // "moc-lok", // Descontinuado
             "moc-urb",
             "moc-spa",
             "moc-rol",
@@ -273,7 +273,7 @@ const vendors = [
             "moc-mai",
             "moc-tas",
             "moc-atd",
-            "moc-rak",
+            // "moc-rak", // Descontinuado
             "moc-tai",
             "moc-dia",
             "moc-sac",
@@ -308,9 +308,9 @@ const vendors = [
             "kbi-trn",
             "bug-sol",
             "col-tra",
-            "jel-mlk",
-            "jel-tra",
-            "jel-eli",
+            // "jel-mlk", // Reemplazado
+            // "jel-tra", // Reemplazado
+            // "jel-eli", // Reemplazado
             "jel-zen",
             "jum-sol",
             "lob-so2",
@@ -356,7 +356,7 @@ const vendors = [
             "K12",
             "K18",
             "K10",
-            "C573",
+            // "C573", // Descontinuado
             "C574",
             "C412",
             "C485",
