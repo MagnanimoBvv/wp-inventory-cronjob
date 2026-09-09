@@ -55,10 +55,10 @@ const vendors = [
             "SIN 160",
             "SIN 937",
             "SIN 495",
-            // "SIN 190",
+            // "SIN 190", // Descontinuado
             "SIN 412",
             "SIN 413",
-            // "SIN 063",
+            // "SIN 063", // Descontinuado
             "SIN 998",
             "SIN 712",
             "SIN 271",
@@ -77,7 +77,7 @@ const vendors = [
             "ANF 070",
             "TMPS 103",
             "TMPS 186",
-            // "TMPS 143",
+            // "TMPS 143", // Descontinuado
             "TMPS 164",
             "TMPS 159",
             "TMPS 180",
@@ -85,7 +85,7 @@ const vendors = [
             "TMPS 148",
             "SIN 114-",
             "SIN 902-",
-            // "SIN 293",
+            // "SIN 293", // Descontinuado
             "SIN 521",
             "SIN 416",
             "SIN 616",
@@ -129,7 +129,7 @@ const vendors = [
             "ECO 090",
             "SH 1280",
             "SH 8015",
-            // "SH 1005",
+            // "SH 1005", // Descontinuado
             "SH 3070",
             "RQ 1161",
             "RQ 1145",
@@ -162,7 +162,7 @@ const vendors = [
             "T 301",
             "BL 134",
             "BL 103",
-            // "BL 172",
+            // "BL 172", // Descontinuado
             "BL 099",
             "BL 277",
             "LON 065",
@@ -172,12 +172,12 @@ const vendors = [
             "BL 310",
             "BL 265",
             "BL 233",
-            // "BL 058",
+            // "BL 058", // Descontinuado
             "BL 001",
             "LE 062",
             "O 125",
             "O 128",
-            // "O 158",
+            // "O 158", // Precio
             "SO 188",
             "SO 174",
             "O 143",
@@ -253,7 +253,7 @@ const vendors = [
             "moc-dai",
             "anf-lin",
             "vas-ven",
-            // "set-pop",
+            // "set-pop", // Descontinuado
             "anf-cav",
             "anf-tan",
             "ter-kri",
@@ -282,7 +282,7 @@ const vendors = [
             "lin-san",
             "lib-pea",
             "lib-tre",
-            // "lib-fab",
+            // "lib-fab", // Descontinuado
             "lib-skd",
             "lib-skb",
             "lib-sks",
@@ -297,10 +297,10 @@ const vendors = [
             "lib-rok",
             "lib-pok",
             "car-skc",
-            // "tap-duo-lli",
+            // "tap-duo-lli", // Fabricación
             "set-rec",
             "set-re2",
-            // "usb-tec",
+            // "usb-tec", // Descontinuado
             "lum-al4",
             "pce-tec",
             "kbi-son",
@@ -379,7 +379,7 @@ const vendors = [
             "T638",
             "BP299",
             "BP286",
-            // "BP282",
+            // "BP282", // Descontinuado
             "BP255",
             "BP327",
             "BP322",

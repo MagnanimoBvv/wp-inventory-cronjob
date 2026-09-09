@@ -1,11 +1,9 @@
 const axios = require('axios');
 
-// ----- Configuración de la etiqueta "resurtido" -----
 const RESTOCK_TAG = 'resurtido';
-const RESTOCK_TAG_DAYS = 7; // Días que se mantiene la etiqueta antes de eliminarse. Cambia este valor para ajustar el vencimiento.
+const RESTOCK_TAG_DAYS = 7;
 const RESTOCK_METAFIELD_NAMESPACE = 'custom';
 const RESTOCK_METAFIELD_KEY = 'vencimiento_resurtido';
-// ----------------------------------------------------
 
 async function getLocationId() {
     const response = await axios.post(
@@ -237,11 +235,6 @@ async function setRestockExpiry(productId, expiryISO) {
     return response.data.data.metafieldsSet.userErrors;
 }
 
-// Aplica la lógica de la etiqueta "resurtido" a un producto.
-// - restocked === true: el inventario subió en esta corrida -> agrega la etiqueta (si falta)
-//   y (re)establece la fecha de vencimiento a N días a partir de ahora.
-// - restocked === false: si el producto ya tiene la etiqueta y la fecha de vencimiento ya pasó
-//   (o no existe), se elimina la etiqueta para mantener la colección actualizada.
 async function applyRestockTag(shopifyProduct, restocked) {
     const hasTag = (shopifyProduct.tags || []).includes(RESTOCK_TAG);
 
