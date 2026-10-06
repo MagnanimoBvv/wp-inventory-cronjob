@@ -19,6 +19,7 @@ jobs:
       INNOVA_USER: ${{ secrets.INNOVA_USER }}
       INNOVA_PASS: ${{ secrets.INNOVA_PASS }}
       INNOVA_AUTH_TOKEN: ${{ secrets.INNOVA_AUTH_TOKEN }}
+      FP_AUTH_TOKEN: ${{ secrets.FP_AUTH_TOKEN }}
       DV_KEY: ${{ secrets.DV_KEY }}
       G4_USER: ${{ secrets.G4_USER }}
       G4_KEY: ${{ secrets.G4_KEY }}

@@ -3,7 +3,12 @@ const { getProductByHandle, updateInventory, updateVariants, applyRestockTag } =
 
 async function getForPromoProducts() {
     const response = await axios.get(
-        'https://4promotional.net:9090/WsEstrategia/inventario'
+        'https://api-external-clients.4promotional.net/api/products',
+        {
+            headers: {
+                'Authorization': `Bearer ${process.env.FP_AUTH_TOKEN}`
+            },
+        }
     );
 
     return response.data;
@@ -17,7 +22,7 @@ async function updateForPromoProducts(locationId, selectedKeys) {
         const product = vendorVariants[0];
         try {
             // if (key !== 'BP-235') continue; // If para pruebas con un producto específico
-            const handle = `${product.descripcion.split(' ')[0]} ${product.nombre_articulo} ${product.id_articulo}`.trim().toLocaleLowerCase().replace(/[\s/]+/g, '-'); // Reemplaza espacios y diagonales
+            const handle = `${product.descripcion.split(' ')[0]} ${product.nombre_artd} ${product.id_articulo}`.trim().toLocaleLowerCase().replace(/[\s/]+/g, '-'); // Reemplaza espacios y diagonales
             const shopifyProduct = await getProductByHandle(handle);
 
             let restocked = false; // Se vuelve true si alguna variante sube de inventario
@@ -37,7 +42,7 @@ async function updateForPromoProducts(locationId, selectedKeys) {
                 // }
                 // continue;
 
-                const variantInventory = vendorVariant.inventario;
+                const variantInventory = parseInt(vendorVariant.inventario, 10);
                 console.log(`Inventario color ${vendorVariant.color}: ${variantInventory}`);
 
                 for (const variant of colorVariants) {
